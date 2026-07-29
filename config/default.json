@@ -1,0 +1,61 @@
+{
+  "llm": {
+    "provider": "anthropic",
+    "model": "claude-3-5-sonnet-20241022",
+    "temperature": 0.3,
+    "max_tokens": 8192,
+    "timeout_ms": 120000,
+    "max_retries": 3,
+    "retry_delay_ms": 1000,
+    "enable_caching": true,
+    "cache_ttl_seconds": 3600
+  },
+  "knowledge": {
+    "update_interval_hours": 168,
+    "max_entries": 10000,
+    "dedup_enabled": true,
+    "scoring_weights": {
+      "recency": 0.4,
+      "relevance": 0.4,
+      "citation_count": 0.2
+    },
+    "sources": [
+      "https://arxiv.org/list/q-bio/recent",
+      "https://www.sciencedirect.com/journal/food-control",
+      "https://www.sciencedirect.com/journal/journal-of-ethnic-foods",
+      "https://www.sciencedirect.com/journal/trends-in-food-science-and-technology",
+      "https://www.sciencedirect.com/journal/meat-science"
+    ]
+  },
+  "compliance": {
+    "default_standard": "both",
+    "strict_mode": false,
+    "enable_cross_contamination_check": true,
+    "enable_traceability_check": true,
+    "certification_authorities": {
+      "halal": ["JAKIM", "ESMA", "MUI", "HFA"],
+      "kosher": ["OU", "CRC", "OK", "KOF-K"]
+    }
+  },
+  "features": {
+    "enable_agent_router": true,
+    "enable_hooks": true,
+    "enable_caching": true,
+    "enable_metrics": true,
+    "enable_trace": false,
+    "enable_auto_fix": true,
+    "max_parallel_agents": 5,
+    "graceful_degradation": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(name)s - %(levelname)s - %(message)s",
+    "file": null,
+    "max_size_mb": 100,
+    "backup_count": 5,
+    "enable_console": true,
+    "enable_structured": true
+  },
+  "environment": "production",
+  "version": "2.0.0"
+}
