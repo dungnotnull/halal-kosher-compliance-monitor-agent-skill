@@ -6,7 +6,6 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.com/downloads/)
 [![Status: Production Ready](https://img.shields.io/badge/Status-Production%20Ready-brightgreen.svg)](PRODUCTION-READY.md)
-[![CI/CD Pipeline](https://github.com/your-org/halal-kosher-compliance-monitor/actions/workflows/ci-cd.yml/badge.svg)](https://github.com/your-org/halal-kosher-compliance-monitor/actions/workflows/ci-cd.yml)
 [![Code Coverage](https://codecov.io/gh/your-org/halal-kosher-compliance-monitor/branch/main/graph/badge.svg)](https://codecov.io/gh/your-org/halal-kosher-compliance-monitor)
 [![Code Style: Black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![Type Checked: mypy](https://img.shields.io/badge/type%20checked-mypy-167116.svg)](https://github.com/python/mypy)
